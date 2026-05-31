@@ -1,0 +1,18 @@
+{
+  "name": "maptap-leaderboard",
+  "version": "1.0.0",
+  "description": "MapTap.gg group leaderboard — static frontend for GitHub Pages",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11"
+  },
+  "dependencies": {
+    "d3": "^7.9.0"
+  }
+}
